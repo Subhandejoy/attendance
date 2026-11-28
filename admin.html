@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>অ্যাডমিন ড্যাশবোর্ড</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap wide">
+  <h1>🛠️ ম্যানেজার / অ্যাডমিন ড্যাশবোর্ড</h1>
+
+  <section id="s-login" class="card" style="max-width:400px">
+    <label>ইউজারনেম</label><input id="u" autocomplete="off" autocapitalize="none">
+    <label>পাসওয়ার্ড</label><input id="p" type="password" autocomplete="off">
+    <button id="btnLogin" class="full">লগইন</button>
+  </section>
+
+  <section id="s-app" hidden>
+    <div class="row" style="align-items:center;margin-bottom:8px">
+      <div class="mut" id="who"></div>
+      <div style="flex:0"><button class="sec" id="btnLogout">লগআউট</button></div>
+    </div>
+    <div class="tabs" id="tabs"></div>
+    <div id="panel"></div>
+  </section>
+</div>
+
+<div id="viewer" class="modal" hidden><div class="card" style="max-width:700px"><div id="viewerBody"></div><button id="viewerClose" class="sec full">বন্ধ করুন</button></div></div>
+
+<script src="common.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>অফিস QR</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="kiosk">
+<div class="kiosk-box" id="login">
+  <h1>Kiosk চালু করুন</h1>
+  <div class="card" style="color:#1c2330;text-align:left;min-width:280px">
+    <label>ইউজারনেম</label><input id="u" autocomplete="off" autocapitalize="none">
+    <label>পাসওয়ার্ড / PIN</label><input id="p" type="password" autocomplete="off">
+    <button id="btnGo" class="full">চালু করুন</button>
+  </div>
+</div>
+<div class="kiosk-box" id="qrScreen" hidden>
+  <canvas id="qrcv" width="400" height="400"></canvas>
+  <div class="ring"><i id="ringfill" style="width:100%"></i></div>
+  <div class="clock" id="clock"></div>
+  <button class="small" id="btnStop">লগআউট</button>
+</div>
+<script src="common.js"></script>
+<script src="kiosk.js"></script>
+</body>
+</html>

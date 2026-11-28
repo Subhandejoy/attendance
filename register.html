@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>নতুন কর্মী রেজিস্ট্রেশন</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <h1>🆕 নতুন কর্মী রেজিস্ট্রেশন</h1>
+
+  <section id="s-login" class="card" hidden>
+    <h2>TL / ম্যানেজার লগইন</h2>
+    <label>ইউজারনেম</label><input id="u" autocomplete="off" autocapitalize="none">
+    <label>পাসওয়ার্ড / PIN</label><input id="p" type="password" autocomplete="off">
+    <button id="btnLogin" class="full">লগইন</button>
+  </section>
+
+  <section id="s-form" hidden>
+    <div class="card">
+      <h2>১. কর্মীর তথ্য</h2>
+      <label>Emp_ID *</label><input id="fEmp" autocapitalize="characters">
+      <label>নাম *</label><input id="fName">
+      <label>ফোন</label><input id="fPhone" inputmode="tel">
+      <label>পদবি</label><input id="fDesig">
+      <label>Team_ID</label><input id="fTeam">
+      <label>Manager_ID</label><input id="fMgr">
+    </div>
+
+    <div class="card">
+      <h2>২. ৫-অ্যাঙ্গেল ফেস ক্যাপচার</h2>
+      <div class="vid" id="faceBox" hidden><video id="cam" class="mirror" playsinline muted></video></div>
+      <div class="steps" id="faceSteps"><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="msg" id="faceMsg">এখনো ক্যাপচার হয়নি</div>
+      <button id="btnFace" class="full">ফেস ক্যাপচার শুরু করুন</button>
+    </div>
+
+    <div class="card">
+      <h2>৩. বাধ্যতামূলক ডকুমেন্ট</h2>
+      <div id="docs"></div>
+      <p class="mut">ছবি ব্রাউজারেই ছোট (কমপ্রেস) হয়ে আপলোড হবে।</p>
+    </div>
+
+    <div class="card">
+      <label style="display:flex;gap:8px;align-items:flex-start;color:var(--txt)">
+        <input id="consent" type="checkbox" style="width:auto;margin-top:4px">
+        <span>কর্মী নিজে সম্মতি দিয়েছেন যে হাজিরা যাচাইয়ের জন্য তাঁর মুখের ডেটা ও ডকুমেন্ট প্রতিষ্ঠান সংরক্ষণ করবে (DPDP Act অনুযায়ী)।</span>
+      </label>
+      <button id="btnSubmit" class="ok full" disabled>রেজিস্ট্রেশন সম্পন্ন করুন</button>
+      <p class="mut center" id="why"></p>
+    </div>
+  </section>
+
+  <section id="s-done" class="card" hidden>
+    <div class="big">✅</div><h2 class="center">রেজিস্ট্রেশন সম্পন্ন</h2>
+    <p class="center mut" id="doneTxt"></p>
+    <a href="index.html"><button class="full">হাজিরা পেজে যান</button></a>
+  </section>
+</div>
+<script src="common.js"></script>
+<script src="register.js"></script>
+</body>
+</html>

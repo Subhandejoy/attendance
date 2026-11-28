@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>হাজিরা</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <h1>📍 হাজিরা</h1>
+
+  <div id="queueBanner" class="card" hidden></div>
+
+  <section id="screen-id" class="screen card">
+    <label for="empId">আপনার Emp_ID</label>
+    <input id="empId" autocomplete="off" autocapitalize="characters" placeholder="যেমন: EMP101">
+    <button id="btnStart" class="full">হাজিরা দিন</button>
+    <button id="btnHist" class="sec full">আমার হাজিরা দেখুন</button>
+    <p class="mut center" id="cacheNote"></p>
+  </section>
+
+  <section id="screen-cam" class="screen card" hidden>
+    <div class="vid"><video id="cam" class="mirror" playsinline muted></video></div>
+    <div class="msg" id="msg">লোড হচ্ছে…</div>
+    <div class="bar"><i id="barfill"></i></div>
+    <button id="btnCancel" class="sec full">বাতিল</button>
+  </section>
+
+  <section id="screen-qr" class="screen card" hidden>
+    <h2>অফিসের QR স্ক্যান করুন</h2>
+    <div class="vid"><video id="qrcam" playsinline muted></video></div>
+    <p class="mut center" id="qrmsg">অফিসের স্ক্রিনের QR ক্যামেরার সামনে ধরুন</p>
+    <button id="btnQrCancel" class="sec full">বাতিল</button>
+  </section>
+
+  <section id="screen-reason" class="screen card" hidden>
+    <div class="big">⚠️</div>
+    <p id="reasonWarn" class="center"></p>
+    <label for="reason">কারণ লিখুন</label>
+    <textarea id="reason" maxlength="300" placeholder="যেমন: ম্যানেজারের নির্দেশে আজ অন্য শিফটে এসেছি"></textarea>
+    <button id="btnReason" class="full">ম্যানেজারের অনুমোদনের জন্য পাঠান</button>
+    <button id="btnReasonCancel" class="sec full">বাতিল</button>
+  </section>
+
+  <section id="screen-done" class="screen card" hidden>
+    <div class="big" id="doneIcon">✅</div>
+    <h2 class="center" id="doneTitle"></h2>
+    <p class="center mut" id="doneSub"></p>
+    <button id="btnDone" class="full">ঠিক আছে</button>
+  </section>
+
+  <section id="screen-hist" class="screen card" hidden>
+    <h2>আমার হাজিরা</h2>
+    <div id="histBody" class="mut">লোড হচ্ছে…</div>
+    <button id="btnHistBack" class="sec full">ফিরে যান</button>
+  </section>
+</div>
+
+<div id="flash" hidden></div>
+
+<div id="modalLogin" class="modal" hidden>
+  <div class="card">
+    <h2>ম্যানেজার / টিম লিডার অনুমোদন</h2>
+    <p class="mut">এই ডিভাইসে প্রথমবার এই কর্মীর হাজিরা চালু করতে TL/ম্যানেজারের লগইন লাগবে।</p>
+    <label>ইউজারনেম</label><input id="lgUser" autocomplete="off" autocapitalize="none">
+    <label>পাসওয়ার্ড / PIN</label><input id="lgPass" type="password" autocomplete="off">
+    <div class="row" style="margin-top:12px">
+      <button id="lgCancel" class="sec">বাতিল</button><button id="lgOk">অনুমোদন</button>
+    </div>
+  </div>
+</div>
+
+<script src="common.js"></script>
+<script src="index.js"></script>
+</body>
+</html>
