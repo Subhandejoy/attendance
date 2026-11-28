@@ -1,5 +1,5 @@
 /* ===== সবার জন্য সাধারণ কোড ===== */
-const API_URL = 'PASTE_YOUR_APPS_SCRIPT_WEB_APP_URL_HERE'; // Apps Script Deploy করার পর /exec লিঙ্কটি এখানে বসান
+const API_URL = 'https://script.google.com/macros/s/AKfycbzI2PhD3aJgu8JvhgN25CW2iJtMFwEhy6CWqpM2i1Usq449tsHtVPq9e54O20okttg/exec'; // Apps Script Deploy করার পর /exec লিঙ্কটি এখানে বসান
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
